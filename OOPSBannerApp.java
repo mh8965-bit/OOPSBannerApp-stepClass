@@ -1,26 +1,18 @@
+
+
 public class OOPSBannerApp {
 
     public static void main(String[] args) {
 
-        // Line 1
-        System.out.println("  *****   " + "  *****   " + "  ******  " + "  ******  ");
+        // Each line represents O   O   P   S
 
-        // Line 2
-        System.out.println(" *     *  " + " *     *  " + " *     *  " + " *        ");
+        System.out.println(String.join(" ", " *** ", " *** ", " **** ", " **** "));
+        System.out.println(String.join(" ", "*   *", "*   *", "*   * ", "*     "));
+        System.out.println(String.join(" ", "*   *", "*   *", "*   * ", "*     "));
+        System.out.println(String.join(" ", "*   *", "*   *", " **** ", " **** "));
+        System.out.println(String.join(" ", "*   *", "*   *", "*     ", "     *"));
+        System.out.println(String.join(" ", "*   *", "*   *", "*     ", "*    *"));
+        System.out.println(String.join(" ", " *** ", " *** ", "*     ", " **** "));
 
-        // Line 3
-        System.out.println(" *     *  " + " *     *  " + " *     *  " + " *        ");
-
-        // Line 4
-        System.out.println(" *     *  " + " *     *  " + " ******   " + "  *****   ");
-
-        // Line 5
-        System.out.println(" *     *  " + " *     *  " + " *        " + "       *  ");
-
-        // Line 6
-        System.out.println(" *     *  " + " *     *  " + " *        " + "       *  ");
-
-        // Line 7
-        System.out.println("  *****   " + "  *****   " + " *        " + " ******   ");
     }
 }
