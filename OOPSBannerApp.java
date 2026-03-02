@@ -3,16 +3,17 @@
 public class OOPSBannerApp {
 
     public static void main(String[] args) {
+        String[][] banner = {
+            {" ***** ", " ***** ", " ***** ", " ***** "},
+            {"*     *", "*     *", "*     *", "*      "},
+            {"*     *", "*     *", " ***** ", " ***** "},
+            {"*     *", "*     *", "*      ", "      *"},
+            {" ***** ", " ***** ", "*      ", " ***** "}
+        };
 
-        // Each line represents O   O   P   S
-
-        System.out.println(String.join(" ", " *** ", " *** ", " **** ", " **** "));
-        System.out.println(String.join(" ", "*   *", "*   *", "*   * ", "*     "));
-        System.out.println(String.join(" ", "*   *", "*   *", "*   * ", "*     "));
-        System.out.println(String.join(" ", "*   *", "*   *", " **** ", " **** "));
-        System.out.println(String.join(" ", "*   *", "*   *", "*     ", "     *"));
-        System.out.println(String.join(" ", "*   *", "*   *", "*     ", "*    *"));
-        System.out.println(String.join(" ", " *** ", " *** ", "*     ", " **** "));
-
+        for (String[] row : banner) {
+            System.out.println(String.join("   ", row));
+        }
     }
+
 }
